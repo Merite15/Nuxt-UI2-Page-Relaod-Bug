@@ -1,0 +1,23 @@
+{
+  "name": "test-application",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev --no-fork",
+    "dev:inspect": "nuxt dev --no-fork --inspect",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "test": "npx vitest",
+    "clean": "npx nuxi cleanup",
+    "test:ui": "vitest --ui",
+    "test:unit": "vitest --run --reporter verbose",
+    "test:coverage": "vitest run --coverage"
+  },
+  "dependencies": {
+    "@nuxt/ui": "2.19.0",
+    "nuxt": "3.17.0"
+  }
+}
