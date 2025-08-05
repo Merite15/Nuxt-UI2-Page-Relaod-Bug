@@ -17,7 +17,7 @@
     "test:coverage": "vitest run --coverage"
   },
   "dependencies": {
-    "@nuxt/ui": "2.19.0",
-    "nuxt": "3.17.0"
+    "@nuxt/ui": "2.22.1",
+    "nuxt": "3.18.1"
   }
 }
