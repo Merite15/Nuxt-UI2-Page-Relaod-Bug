@@ -3,7 +3,7 @@
 </script>
 
 <template>
-    <div class="bg-red-500 h-screen flex items-center justify-center">
+    <div class="bg-cyan-500 h-screen flex items-center justify-center">
         <p>Tester</p>
     </div>
 </template>
